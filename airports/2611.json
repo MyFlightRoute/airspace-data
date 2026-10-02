@@ -1,0 +1,117 @@
+{
+  "cycle": "2611",
+  "effective_date": "2026-10-29",
+  "opened": [
+    {
+      "airport_id": "4CO9",
+      "airport_name": "MARIA VILMA FLD",
+      "city": "BRIGHTON",
+      "state_code": "CO",
+      "state_name": "COLORADO"
+    },
+    {
+      "airport_id": "CO40",
+      "airport_name": "PLANE AND MANE",
+      "city": "FRANKTOWN",
+      "state_code": "CO",
+      "state_name": "COLORADO"
+    },
+    {
+      "airport_id": "5CO7",
+      "airport_name": "VIRGA RIDGE FLD",
+      "city": "WELLINGTON",
+      "state_code": "CO",
+      "state_name": "COLORADO"
+    },
+    {
+      "airport_id": "8WA2",
+      "airport_name": "ISLAND AIRE FARMS",
+      "city": "CATHLAMET",
+      "state_code": "WA",
+      "state_name": "WASHINGTON"
+    },
+    {
+      "airport_id": "1WA3",
+      "airport_name": "COLUMBIA CREST WINERY",
+      "city": "PATERSON",
+      "state_code": "WA",
+      "state_name": "WASHINGTON"
+    },
+    {
+      "airport_id": "17WA",
+      "airport_name": "FLY FOR FUN",
+      "city": "VANCOUVER",
+      "state_code": "WA",
+      "state_name": "WASHINGTON"
+    },
+    {
+      "airport_id": "WY70",
+      "airport_name": "LOWMILLER",
+      "city": "LOVELL",
+      "state_code": "WY",
+      "state_name": "WYOMING"
+    },
+    {
+      "airport_id": "82WY",
+      "airport_name": "MILLER STRIP",
+      "city": "LUSK",
+      "state_code": "WY",
+      "state_name": "WYOMING"
+    },
+    {
+      "airport_id": "95WY",
+      "airport_name": "ROCKING T",
+      "city": "LUSK",
+      "state_code": "WY",
+      "state_name": "WYOMING"
+    }
+  ],
+  "closed": [
+    {
+      "airport_id": "4CO6",
+      "airport_name": "LUTHERAN MEDICAL CENTER",
+      "city": "WHEAT RIDGE",
+      "state_code": "CO",
+      "state_name": "COLORADO"
+    },
+    {
+      "airport_id": "OR64",
+      "airport_name": "BEACH RANCH",
+      "city": "ENTERPRISE",
+      "state_code": "OR",
+      "state_name": "OREGON"
+    },
+    {
+      "airport_id": "W56",
+      "airport_name": "FLY FOR FUN",
+      "city": "VANCOUVER",
+      "state_code": "WA",
+      "state_name": "WASHINGTON"
+    },
+    {
+      "airport_id": "0WY1",
+      "airport_name": "DORSEY CREEK RANCH",
+      "city": "BASIN",
+      "state_code": "WY",
+      "state_name": "WYOMING"
+    }
+  ],
+  "renamed": [
+    {
+      "airport_id": "MT75",
+      "old_name": "BILLINGS LIMITED ARMY AIR SUPPORT FACILITY",
+      "new_name": "BILLINGS ARMY AIR SUPPORT FACILITY",
+      "city": "BILLINGS",
+      "state_code": "MT",
+      "state_name": "MONTANA"
+    },
+    {
+      "airport_id": "0OR5",
+      "old_name": "EAST OREGON CATTLE COMPANY",
+      "new_name": "DESIMONE",
+      "city": "EAGLE POINT",
+      "state_code": "OR",
+      "state_name": "OREGON"
+    }
+  ]
+}

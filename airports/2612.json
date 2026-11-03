@@ -1,0 +1,46 @@
+{
+  "cycle": "2612",
+  "effective_date": "2026-11-26",
+  "opened": [
+    {
+      "airport_id": "85MT",
+      "airport_name": "SHAULES",
+      "city": "BILLINGS",
+      "state_code": "MT",
+      "state_name": "MONTANA"
+    },
+    {
+      "airport_id": "MT11",
+      "airport_name": "DRY CREEK RANCH",
+      "city": "WHITEHALL",
+      "state_code": "MT",
+      "state_name": "MONTANA"
+    }
+  ],
+  "closed": [
+    {
+      "airport_id": "4CL3",
+      "airport_name": "ANTELOPE VALLEY RANCH",
+      "city": "WILLIAMS",
+      "state_code": "CA",
+      "state_name": "CALIFORNIA"
+    },
+    {
+      "airport_id": "2ID6",
+      "airport_name": "LEMONS FLD",
+      "city": "FRUITLAND",
+      "state_code": "ID",
+      "state_name": "IDAHO"
+    }
+  ],
+  "renamed": [
+    {
+      "airport_id": "CL46",
+      "old_name": "QUAIL LAKE SKY PARK",
+      "new_name": "QUAIL LAKE",
+      "city": "GORMAN/LANCASTER",
+      "state_code": "CA",
+      "state_name": "CALIFORNIA"
+    }
+  ]
+}

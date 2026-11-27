@@ -1,0 +1,47 @@
+{
+  "cycle": "2613",
+  "effective_date": "2026-12-24",
+  "opened": [
+    {
+      "airport_id": "47AZ",
+      "airport_name": "NEW FRONTIER",
+      "city": "MEADVIEW",
+      "state_code": "AZ",
+      "state_name": "ARIZONA"
+    },
+    {
+      "airport_id": "4CO8",
+      "airport_name": "PAGOSA SPRINGS MEDICAL CENTER",
+      "city": "PAGOSA SPRINGS",
+      "state_code": "CO",
+      "state_name": "COLORADO"
+    }
+  ],
+  "closed": [
+    {
+      "airport_id": "57CN",
+      "airport_name": "VAN VLECK",
+      "city": "RANCHO MURIETA",
+      "state_code": "CA",
+      "state_name": "CALIFORNIA"
+    }
+  ],
+  "renamed": [
+    {
+      "airport_id": "7CL1",
+      "old_name": "UCSF BENIOFF CHILDRENS HOSPITAL OAKLAND",
+      "new_name": "UCSF BENIOFF CHILDRENS HOSPITAL",
+      "city": "OAKLAND",
+      "state_code": "CA",
+      "state_name": "CALIFORNIA"
+    },
+    {
+      "airport_id": "ID45",
+      "old_name": "SLICKPOO MX PARK",
+      "new_name": "SLICKPOO",
+      "city": "SLICKPOO",
+      "state_code": "ID",
+      "state_name": "IDAHO"
+    }
+  ]
+}
